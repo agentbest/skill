@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方｜エージェントベストジョブ キャリアチェンジ</title>
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://skill.agent-best.net/guide/infra-engineer-work/">
+<meta name="description" content="インフラエンジニアの仕事内容を、設計・構築・運用・監視・障害対応に分けて解説。未経験の人がつまずきやすい場面と、慣れていくための具体的な進め方を整理して紹介します。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="エージェントベストジョブ キャリアチェンジ">
+<meta property="og:title" content="インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方">
+<meta property="og:description" content="インフラエンジニアの仕事内容を、設計・構築・運用・監視・障害対応に分けて解説。未経験の人がつまずきやすい場面と、慣れていくための具体的な進め方を整理して紹介します。">
+<meta property="og:url" content="https://skill.agent-best.net/guide/infra-engineer-work/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://skill.agent-best.net/assets/ogp.jpg?v=20261112">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://skill.agent-best.net/assets/ogp.jpg?v=20261112">
+<script>try{var t=localStorage.getItem("jobsite-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1XXMP8Y1B4');
+</script>
+<!-- 見た目は検索画面と同じ。rebuild.js が template.html の <style> を assets/site.css に書き出している -->
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .topbar__inner .btn-head{margin-left:auto}
+  .lp{padding:10px 0 60px; max-width:900px}
+  .lp h1{margin:8px 0 6px; font-size:clamp(1.3rem,2.6vw,1.7rem); font-weight:800; line-height:1.4}
+  .lp__lead{margin:0 0 14px; color:var(--ink-2); font-size:14.5px}
+  .lp__stats{display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 18px; padding:0; list-style:none; font-size:13px; color:var(--ink-3)}
+  .lp__stats b{font-family:var(--mono); color:var(--ink); font-weight:800; font-size:15px; margin-right:3px}
+  .lp__nav{margin:0 0 22px}
+  .lp__nav p{margin:0 0 6px; font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--ink-3)}
+  .lp__pills{display:flex; flex-wrap:wrap; gap:6px}
+  .lp__pills a{font-size:12.5px; padding:5px 11px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--ink-2); text-decoration:none}
+  .lp__pills a:hover{border-color:var(--accent); color:var(--accent)}
+  .lp__pills a b{font-family:var(--mono); color:var(--ink-3); font-weight:600; margin-left:4px}
+  .lp__all{display:flex; justify-content:center; margin:22px 0}
+  .lp__all a{display:inline-flex; align-items:center; gap:8px; padding:13px 26px; border-radius:999px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none}
+  .lp__all a:hover{background:var(--accent-strong)}
+  .lp__cta{margin-top:26px; padding:20px 22px; border:1px solid var(--line); border-radius:var(--r-card); background:var(--surface-2)}
+  .lp__cta h2{margin:0 0 6px; font-size:16px; font-weight:800}
+  .lp__cta p{margin:0 0 12px; font-size:13.5px; color:var(--ink-2); line-height:1.8}
+  .jrow__top{padding-right:0}
+  .jrow__title{padding-right:0}
+</style>
+<!-- 運営会社＝転職エージェント（有料職業紹介 13-ユ-316964）であることを検索エンジンに示す。コーポレートと同じ @id -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","EmploymentAgency"],"@id":"https://www.agent-best.net/#organization","name":"株式会社エージェントベスト","alternateName":"AGENT BEST","url":"https://www.agent-best.net/","logo":"https://www.agent-best.net/logo.png","description":"IT・スタートアップ・M&A・コンサル領域に強い転職エージェント。未経験・第二新卒からのキャリアチェンジも支援しています。","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"港区","streetAddress":"六本木4-8-7 嶋田ビル5階"},"hasCredential":{"@type":"EducationalOccupationalCredential","name":"有料職業紹介事業許可","credentialCategory":"厚生労働大臣許可","identifier":"13-ユ-316964","recognizedBy":{"@type":"GovernmentOrganization","name":"厚生労働省"}}}</script>
+<style>
+.gd{max-width:760px}
+.gd h1{font-size:clamp(1.35rem,2.8vw,1.75rem)}
+.gd__meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px;font-size:12.5px;color:var(--ink-3)}
+.gd__meta a{color:var(--ink-3)}
+.gd__lead{font-size:15px;line-height:1.95;color:var(--ink-2);margin:0 0 18px}
+.gd__points{margin:0 0 22px;padding:16px 18px 14px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface-2)}
+.gd__points p{margin:0 0 8px;font-weight:800;font-size:13.5px}
+.gd__points ul{margin:0;padding-left:1.2em;line-height:1.85;font-size:14px}
+.gd__toc{margin:0 0 26px;padding:14px 18px;border-left:3px solid var(--accent);background:var(--surface)}
+.gd__toc p{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--ink-3)}
+.gd__toc ol{margin:0;padding-left:1.3em;line-height:1.9;font-size:14px}
+.gd__toc a{color:var(--ink-2);text-decoration:none}.gd__toc a:hover{color:var(--accent)}
+.gd h2{margin:34px 0 12px;padding:0 0 8px;border-bottom:2px solid var(--line);font-size:1.18rem;line-height:1.5;scroll-margin-top:80px}
+.gd section p{margin:0 0 14px;line-height:2;font-size:15px}
+.gd section ul{margin:0 0 16px;padding:12px 16px 12px 2em;background:var(--surface-2);border-radius:12px;line-height:1.9;font-size:14.5px}
+.gd__faq dt{margin:16px 0 4px;font-weight:800;font-size:14.5px}
+.gd__faq dt::before{content:"Q. ";color:var(--accent)}
+.gd__faq dd{margin:0 0 8px;line-height:1.95;font-size:14.5px;color:var(--ink-2)}
+.gd__cta{margin:34px 0 0;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface-2)}
+.gd__cta h2{margin:0 0 6px;padding:0;border:0;font-size:16px}
+.gd__cta p{margin:0 0 12px;font-size:13.5px;line-height:1.8;color:var(--ink-2)}
+.gd__btns{display:flex;flex-wrap:wrap;gap:10px}
+.gd__btns a{display:inline-flex;align-items:center;padding:11px 20px;border-radius:999px;font-weight:800;font-size:14px;text-decoration:none;border:1px solid var(--accent);color:var(--accent)}
+.gd__btns a.pri{background:var(--accent);color:#fff}
+.gd__rel{margin:30px 0 0}
+.gd__rel h2{font-size:1.05rem}
+.gd__rel ul,.gdl ul{margin:0;padding:0;list-style:none}
+.gd__rel li,.gdl li{border-bottom:1px solid var(--line)}
+.gd__rel a,.gdl li a{display:block;padding:11px 2px;color:var(--ink);text-decoration:none;font-size:14px;line-height:1.6}
+.gd__rel a:hover,.gdl li a:hover{color:var(--accent)}
+.gdl{max-width:900px}
+.gdl__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:0 0 26px}
+.gdl__grid a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink);font-weight:700;font-size:14px}
+.gdl__grid a span{display:block;margin-top:2px;font-weight:500;font-size:12px;color:var(--ink-3)}
+.gdl__grid a:hover{border-color:var(--accent)}
+.gdl h2{margin:28px 0 10px;font-size:1.12rem}
+.gdl__sub{margin:18px 0 6px;font-size:13px;color:var(--ink-3);font-weight:700}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://skill.agent-best.net/"},{"@type":"ListItem","position":2,"name":"転職ガイド","item":"https://skill.agent-best.net/guide/"},{"@type":"ListItem","position":3,"name":"インフラエンジニアへの転職","item":"https://skill.agent-best.net/guide/job/infra-engineer/"},{"@type":"ListItem","position":4,"name":"インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方","item":"https://skill.agent-best.net/guide/infra-engineer-work/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方","description":"インフラエンジニアの仕事内容を、設計・構築・運用・監視・障害対応に分けて解説。未経験の人がつまずきやすい場面と、慣れていくための具体的な進め方を整理して紹介します。","datePublished":"2026-12-01","dateModified":"2026-12-01","mainEntityOfPage":"https://skill.agent-best.net/guide/infra-engineer-work/","image":"https://skill.agent-best.net/assets/ogp.jpg?v=20261112","author":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"},"publisher":{"@id":"https://www.agent-best.net/#organization"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"インフラエンジニアは、毎日どんな1日を過ごしますか？","acceptedAnswer":{"@type":"Answer","text":"会社や担当によって異なります。運用・監視中心の場合は、稼働状況の確認、アラートの対応、依頼された設定変更などを、手順に沿って進める1日になることが多いです。構築の案件では、設計書に沿って設定する時間が長くなります。"}},{"@type":"Question","name":"障害対応は、未経験でもできますか？","acceptedAnswer":{"@type":"Answer","text":"最初から単独で対応することは少なく、先輩の指示のもとで、状況の確認や記録、報告を担当することが多いです。経験を積みながら、切り分けの手順を身につけていく流れが一般的です。"}},{"@type":"Question","name":"クラウドが主流になると、インフラの仕事はなくなりますか？","acceptedAnswer":{"@type":"Answer","text":"使う道具は変わっても、必要な性能を考えて設定し、保ち続ける仕事は残ります。クラウドの知識も含めて、基礎の仕組みを理解しておくことが役に立つ場面は多くあります。"}}]}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="/" aria-label="エージェントベストジョブ キャリアチェンジ トップ">
+      <img class="brand__mark" src="/assets/mark.png" alt="" aria-hidden="true" width="156" height="120">
+      <span class="brand__txt">
+        <span class="brand__name">エージェントベストジョブ キャリアチェンジ</span>
+        <span class="brand__sub">AGENT BEST JOB</span>
+      </span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="/">求人を探す</a>
+      <a href="/guide/">転職ノウハウ</a>
+      <a href="/apply.html">転職支援サービス</a>
+    </nav>
+    <a class="btn-head" href="/apply.html" data-apply="">
+      <span class="btn-head__long">転職支援に申し込む</span>
+      <span class="btn-head__short">無料で申し込む</span>
+      <span class="free">無料</span>
+    </a>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="crumb" aria-label="パンくず"><a href="/">トップ</a> <span aria-hidden="true">›</span> <a href="/guide/">転職ガイド</a> <span aria-hidden="true">›</span> <a href="/guide/job/infra-engineer/">インフラエンジニアへの転職</a> <span aria-hidden="true">›</span> <span>インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方</span></nav>
+  <main class="lp gd"><article><h1>インフラエンジニアの仕事内容｜未経験の人がつまずきやすい業務と慣れ方</h1><div class="gd__meta"><span>更新日 2026-12-01</span><a href="/guide/job/infra-engineer/">インフラエンジニアへの転職</a><span>エージェントベスト キャリア編集部</span></div><p class="gd__lead">インフラエンジニアは、サーバーやネットワークといった、システムを動かすための土台を担当する仕事です。ただ、画面の見える仕事ではないため、実際に1日何をしているのか、想像しにくい人も多いでしょう。この記事では、インフラエンジニアの仕事内容を、設計・構築・運用・監視・障害対応という流れに沿って説明し、未経験の人がつまずきやすい場面と、慣れていくための進め方を取り上げます。仕事に向いているかどうかの話や、なるための準備は別の記事で扱い、ここでは仕事の中身に絞ります。</p><div class="gd__points"><p>この記事のポイント</p><ul><li>仕事は、設計・構築・運用・監視・障害対応に分けて捉えられる</li><li>未経験の最初は、運用や監視から入ることが多い</li><li>つまずきやすいのは、用語の多さ・夜間対応・手順の厳守</li></ul></div><nav class="gd__toc" aria-label="目次"><p>目次</p><ol><li><a href="#s1">インフラエンジニアの仕事は、設計・構築・運用に大きく分かれる</a></li><li><a href="#s2">運用と監視は、システムを止めないための日々の作業</a></li><li><a href="#s3">障害対応は、落ち着いて切り分け、報告する仕事</a></li><li><a href="#s4">未経験の人がつまずきやすい業務と、その乗り越え方</a></li><li><a href="#s5">慣れていくための進め方：記録・振り返り・小さな環境での練習</a></li><li><a href="#s6">求人票で、仕事内容の範囲と配属先を確認する</a></li><li><a href="#faq">よくある質問</a></li></ol></nav><section><h2 id="s1">インフラエンジニアの仕事は、設計・構築・運用に大きく分かれる</h2><p>インフラエンジニアの仕事は、システムが動くための土台を、考えて、作って、保つことです。流れとしては、まず設計で、どんな性能や安定性が必要かを整理し、どのサーバーやネットワーク機器を使うかを決めます。次に構築で、実際に機器や仮想環境を用意し、設定を行って、動く状態にします。そして運用で、動いているシステムを保ち、問題が起きれば対応します。</p><p>この3つのうち、未経験の人が最初に関わることが多いのは、運用の部分です。設計や構築は、システム全体を見渡す知識が必要になるため、経験者が担当する会社が一般的です。ただし、会社や配属先によって分担は異なり、入社直後から構築の補助に入る場合もあります。</p><p>また、近年は、自社で機器を持たず、クラウドと呼ばれる外部のサービス上にインフラを作る場面も増えています。その場合も、必要な性能を考えて設定し、保ち続けるという仕事の本質は変わりません。使う道具が変わるだけで、考え方は共通しています。</p><p>仕事の相手も、開発とは少し違います。インフラは、開発チームや社内の利用者、顧客先の担当者など、システムを使う人すべてが相手になります。依頼を受けて設定を変えるときも、影響を受ける人がどこまでいるかを考えて、作業の時間帯や連絡の方法を決めます。技術だけでなく、周りと調整する力も使う仕事です。</p></section>
+<section><h2 id="s2">運用と監視は、システムを止めないための日々の作業</h2><p>運用の仕事は、システムが正常に動き続けるよう、日々の状態を確認し、必要な作業を行うことです。具体的には、サーバーの稼働状況を見る、ディスクの空き容量を確認する、ソフトウェアの更新を適用する、利用者から依頼された設定変更をする、といった作業があります。</p><p>監視は、専用のツールの画面を見て、異常の兆候を早く見つける作業です。アラートが出たら、内容を確認し、手順書に従って一次対応を行い、必要なら上位の担当者に報告します。24時間止められないシステムでは、夜間や休日も監視の担当を置く会社があり、交代制や当番制の勤務になる場合もあります。</p><p>未経験の人は、最初の数か月、この運用・監視の作業を手順書に沿って行うことが多くあります。作業自体は決まった手順の繰り返しに見えても、その手順がなぜその順番なのかを理解しようとする姿勢が、のちの成長につながります。手順の意味を先輩に聞き、自分の言葉でメモに残しておくと、構築や設計に進んだときの土台になります。</p><p>運用では、ドキュメントの整備も大切な作業です。構成図や手順書を最新の状態に保つことで、担当が変わっても、同じ品質で作業を続けられます。未経験の人が手順書の分かりにくい点に気づいたときは、先輩に伝えて改善する提案をすると、新しい目線として役に立つことがあります。</p><ul><li>稼働状況の確認：サーバーの負荷、ディスクの空き、サービスの状態を見る</li><li>定期作業：ソフトウェアの更新、バックアップの確認を行う</li><li>依頼対応：アカウントの追加や、設定の変更を行う</li><li>アラート対応：異常の通知を確認し、一次対応や報告を行う</li></ul></section>
+<section><h2 id="s3">障害対応は、落ち着いて切り分け、報告する仕事</h2><p>障害対応は、システムが想定どおりに動かなくなったときに、原因を探り、復旧させる仕事です。インフラエンジニアの仕事の中で、最も緊張する場面のひとつといえます。ネットワークがつながらない、サーバーが応答しない、画面が表示されないといった連絡が入ると、どこに原因があるのかを順に確かめていきます。</p><p>原因の切り分けでは、通信の流れを順にたどり、どこまでは正常で、どこから異常かを絞り込みます。利用者の端末から、ネットワーク機器、サーバー、その先のサービスまで、一つずつ確認していく作業です。慌てて複数の操作を同時に行うと、原因が分からなくなるため、確認した内容と、実施した操作を、時刻とともに記録に残していきます。</p><p>障害対応では、技術だけでなく、報告の仕方も重視されます。今何が起きているか、影響範囲はどこまでか、いつごろ復旧の見込みかを、関係者に分かりやすく伝えることが求められます。未経験の人は、自分で直そうとするより、状況を正確に先輩へ共有する役割から始めることが多く、その際は、分かっていることと分かっていないことを分けて伝えると、判断の助けになります。</p><p>障害が収まったあとには、振り返りの作業があります。原因は何だったのか、対応に時間がかかった点はどこか、同じことを防ぐには何をすればよいかを整理し、記録に残して、手順の改善につなげます。未経験の人も、この振り返りに参加することで、実際の障害から多くを学べます。</p></section>
+<section><h2 id="s4">未経験の人がつまずきやすい業務と、その乗り越え方</h2><p>つまずきやすい点の一つは、用語の多さです。サーバー、ネットワーク、セキュリティ、クラウドと、扱う分野が広く、似た名前の用語が次々に出てきます。最初から全部を覚えようとせず、日々の業務で出会った用語を、その日のうちに調べて、自分用のメモに整理していくと、少しずつつながって理解できるようになります。</p><p>もう一つは、手順の厳守です。インフラの作業では、一つの操作の誤りが、多くの利用者に影響することがあります。そのため、手順書にない操作を自己判断で行わない、作業前に確認を挟む、作業後に結果を記録するといった習慣が重視されます。慣れるまでは窮屈に感じるかもしれませんが、手順どおりに進める姿勢そのものが信頼につながります。</p><p>夜間対応や待機のある勤務も、慣れるまで負担を感じやすい点です。生活リズムが変わる場合は、休息の取り方を意識して、睡眠の時間を確保する工夫が必要になります。求人の段階で、夜勤や待機の頻度、手当の扱いを確認しておくと、入社後の負担を想像しやすくなります。つまずいたときは、早めに先輩へ相談し、一人で抱え込まないことが、続けるうえでも大切です。</p></section>
+<section><h2 id="s5">慣れていくための進め方：記録・振り返り・小さな環境での練習</h2><p>慣れるための基本は、日々の作業を記録し、振り返ることです。その日に行った作業、分からなかった点、調べて分かったことを、短くメモに残します。週の終わりに見返すと、同じところで詰まっていないか、成長した点はどこかが見えてきます。</p><p>もう一つは、小さな環境で練習することです。業務で触れる環境は、間違えると影響が大きいため、自分のパソコン上の仮想環境で、同じ操作を試しておくと、理解が深まります。例えば、業務で見たアラートの原因を、自分の環境で再現してみる、設定を変えるとどう動きが変わるかを確かめる、といった練習ができます。</p><p>また、先輩の作業を横で見て学ぶ機会も大切です。手順書に書かれていない、判断の理由や、気をつける点が、会話の中で分かることもあります。作業を見せてもらう前に、事前に質問を用意しておくと、限られた時間でも多くを学べます。資格に取り組むなら、基礎を整理する手段として、LPICやCCNAなどがありますが、試験の内容や日程は変わるため、公式サイトで最新を確認してください。</p></section>
+<section><h2 id="s6">求人票で、仕事内容の範囲と配属先を確認する</h2><p>インフラエンジニアの求人は、同じ名前でも、担当する範囲が会社によって大きく違います。『仕事内容』の欄で、運用・監視なのか、構築や設計も含むのかを確認します。最初は運用・監視でも、その後に構築や設計へ進む道筋が書かれているか、面接で聞けるかを見ておくと、先の見通しが立てやすくなります。</p><p>『配属』の欄では、自社のシステムを扱う部署なのか、顧客先に常駐するのかを確かめます。常駐の場合は、案件ごとに環境や、勤務地が変わる可能性があります。『勤務時間』の欄では、夜勤、交代制、待機当番の有無と、それに伴う手当の記載を見ます。</p><p>当サイトに掲載している未経験・第二新卒向けのインフラエンジニアの求人（2026年11月時点・33件）では、年収の下限の中央値が365万円でした。給与の欄では、基本給と手当の内訳、固定残業代の有無も読み取ります。気になる点は、面接の逆質問で、『入社後の最初の半年は、どのような業務を担当しますか』のように、仕事への関心が伝わる形で確認するのがおすすめです。</p></section>
+<section class="gd__faq"><h2 id="faq">よくある質問</h2><dl><dt>インフラエンジニアは、毎日どんな1日を過ごしますか？</dt><dd>会社や担当によって異なります。運用・監視中心の場合は、稼働状況の確認、アラートの対応、依頼された設定変更などを、手順に沿って進める1日になることが多いです。構築の案件では、設計書に沿って設定する時間が長くなります。</dd><dt>障害対応は、未経験でもできますか？</dt><dd>最初から単独で対応することは少なく、先輩の指示のもとで、状況の確認や記録、報告を担当することが多いです。経験を積みながら、切り分けの手順を身につけていく流れが一般的です。</dd><dt>クラウドが主流になると、インフラの仕事はなくなりますか？</dt><dd>使う道具は変わっても、必要な性能を考えて設定し、保ち続ける仕事は残ります。クラウドの知識も含めて、基礎の仕組みを理解しておくことが役に立つ場面は多くあります。</dd></dl></section></article><aside class="gd__cta"><h2>未経験から始められるインフラエンジニアの求人を見る</h2><p>エージェントベストジョブ キャリアチェンジでは、未経験可・第二新卒歓迎の求人を職種や勤務地から探せます。応募書類や面接の準備から相談したい方は、転職支援サービス（無料）もご利用ください。</p><div class="gd__btns"><a class="pri" href="/jobs/engineer/">求人を探す</a><a href="/apply.html" data-apply="">転職支援に申し込む（無料）</a></div></aside><nav class="gd__rel" aria-label="関連記事"><h2>あわせて読みたい</h2><ul><li><a href="/guide/infra-engineer-fit/">インフラエンジニアに向いている人・向いていない人｜未経験で判断する材料</a></li><li><a href="/guide/infra-engineer-motivation/">未経験でインフラエンジニアへ転職する志望動機の書き方｜例文と組み立て方</a></li><li><a href="/guide/infra-engineer-self-pr/">未経験からインフラエンジニアを目指す自己PRの書き方｜前職の経験の言い換え方</a></li><li><a href="/guide/infra-engineer-resume/">未経験でインフラエンジニアに応募する職務経歴書の書き方｜書く順番と見本</a></li><li><a href="/guide/infra-engineer-interview/">インフラエンジニアの面接でよく聞かれる質問｜未経験者の答え方</a></li><li><a href="/guide/accounting-work/">経理の仕事内容｜未経験の人がつまずきやすい業務と慣れ方</a></li><li><a href="/guide/ad-sales-work/">広告営業の仕事内容｜未経験の人がつまずきやすい業務と慣れ方</a></li></ul><p style="margin:12px 0 0;font-size:13px"><a href="/guide/job/infra-engineer/">インフラエンジニアへの転職の記事一覧へ</a> ・ <a href="/guide/">転職ガイドのトップへ</a></p></nav></main>
+</div>
+
+<footer class="site-foot">
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img class="foot__logo foot__logo--light" src="/assets/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
+      <img class="foot__logo foot__logo--dark" src="/assets/logo-white.png" alt="" aria-hidden="true" width="508" height="120">
+      <strong>エージェントベストジョブ キャリアチェンジ</strong>
+      <span>人材紹介サービス「エージェントベスト」が運営しています。ご利用はすべて無料です。</span>
+    </div>
+    <dl class="foot__meta">
+      <dt>運営会社</dt><dd>株式会社エージェントベスト</dd>
+      <dt>所在地</dt><dd>東京都港区六本木4-8-7 嶋田ビル5階</dd>
+      <dt>許可番号</dt><dd>有料職業紹介事業 13-ユ-316964</dd>
+    </dl>
+    <nav class="foot__links">
+      <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社サイト</a>
+      <a href="/company/">企業一覧</a>
+      <a href="/guide/">未経験・第二新卒の転職ノウハウ</a>
+      <a href="/terms.html">利用規約</a>
+      <a href="/privacy.html">プライバシーポリシー（人材紹介）</a>
+      <a href="/privacy-ad.html">プライバシーポリシー（求人広告）</a>
+      <a href="https://www.agent-best.net/contact" target="_blank" rel="noopener">お問い合わせ</a>
+    </nav>
+    <nav class="foot__links foot__links--sub">
+      <span>専門ページ</span>
+      <a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PMのキャリア支援</a>
+      <a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへ</a>
+      <a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">ハイクラスを含むすべての中途求人を探す</a>
+      <a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件を探す（エンジニア・コンサルの業務委託）</a>
+      <a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人を探す</a>
+      <a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生向けキャリア支援</a>
+    </nav>
+    <p class="foot__copy">&copy; 株式会社エージェントベスト</p>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://saiyo-media.agent-best.net/" target="_blank" rel="noopener">求人広告代理店（求人媒体の比較・申込）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+
+<script>
+  document.addEventListener('click', function(e){
+    if(typeof window.gtag !== 'function') return;
+    var a = e.target && e.target.closest && e.target.closest('a[data-apply]');
+    if(a) window.gtag('event','apply_click',{job_id:a.getAttribute('data-apply'), page_path:location.pathname, source:'static'});
+    var l = e.target && e.target.closest && e.target.closest('[data-line-cta]');
+    if(l) window.gtag('event','line_add_friend',{placement:l.getAttribute('data-line-cta'), page_path:location.pathname});
+  }, true);
+</script>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="skill" data-mode="seeker" data-label="skill（未経験・第二新卒の求人）"></script><!-- ab-chat:end -->
+</body>
+</html>

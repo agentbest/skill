@@ -7,3 +7,4 @@ Disallow: /apply.html
 Disallow: /?
 
 Sitemap: https://skill.agent-best.net/sitemap.xml
+Sitemap: https://skill.agent-best.net/guide/sitemap.xml
