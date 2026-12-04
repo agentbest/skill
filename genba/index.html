@@ -155,6 +155,19 @@ footer{padding:40px 0 100px;color:var(--ink-faint);font-size:.85rem;border-top:1
 .sticky .btn{width:100%;padding:13px}
 @media (max-width:760px){.sticky{display:block}.hd .mini{display:none}}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -177,6 +190,7 @@ footer{padding:40px 0 100px;color:var(--ink-faint);font-size:.85rem;border-top:1
     <a class="btn" href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener" data-cta="hero">まずは無料で話を聞いてみる <small>オンライン30分</small></a>
     <p class="note">相談だけでも大丈夫です。無理に転職をすすめることはありません。</p>
   </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="勤務を終えて休憩室で一息つくケアスタッフ" fetchpriority="high" decoding="async">
 </section>
 
 <section class="alarm" id="check">
@@ -194,6 +208,7 @@ footer{padding:40px 0 100px;color:var(--ink-faint);font-size:.85rem;border-top:1
     </ul>
     <p class="punch">体力で続けている仕事は、体力が落ちたときに続けられなくなります。<small>だからこそ、まだ動ける今のうちに「長く続けられる働き方」に切り替えることを考えてみてください。</small></p>
   </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="製造ラインで品質を確認する現場スタッフ" loading="lazy" decoding="async">
 </section>
 
 <section id="truth">
@@ -207,6 +222,7 @@ footer{padding:40px 0 100px;color:var(--ink-faint);font-size:.85rem;border-top:1
       <div class="card"><p class="num">03</p><h3>忙しくても投げ出さない力</h3><p>人手が足りない中で現場を回してきた経験は、数字や締め切りのある仕事でも「この人なら大丈夫」と評価されます。</p></div>
     </div>
   </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="現場での経験をキャリアアドバイザーに話す転職希望者" loading="lazy" decoding="async">
 </section>
 
 <section id="map" style="padding-top:0">
