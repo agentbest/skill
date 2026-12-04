@@ -1,0 +1,30 @@
+.guide-body-image {
+  margin: 1.75rem 0;
+}
+
+.guide-body-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.gdl .guide-thumbnail-item > a {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-height: 3.5rem;
+}
+
+.gdl .guide-thumbnail-item > a > img {
+  flex: 0 0 auto;
+  width: clamp(76px, 19vw, 112px);
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.gdl .guide-thumbnail-item > a > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
