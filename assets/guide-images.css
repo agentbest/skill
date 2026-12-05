@@ -343,6 +343,13 @@
   overflow-wrap: anywhere;
 }
 
+.guide-yn-panel__response {
+  margin: 0 0 6px;
+  color: var(--ink-2);
+  font-size: .875rem;
+  font-weight: 750;
+}
+
 .guide-yn-panel__recommendation {
   margin-top: 14px;
   padding: 10px 12px;

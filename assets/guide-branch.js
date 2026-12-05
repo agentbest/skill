@@ -35,7 +35,39 @@
 
     const panel = document.createElement("div");
     panel.className = "guide-yn-panel";
-    const history = [questions[0]];
+    const historyKey = `${location.pathname}:${questions[0].id}`;
+    const journey = [questions[0]];
+    const selections = [];
+
+    function select(index) {
+      const answer = steps.get(journey.at(-1))?.answers[index];
+      if (!answer) return false;
+      selections.push(index);
+      journey.push(answer.destination);
+      return true;
+    }
+
+    function restoreSelections() {
+      journey.length = 1;
+      selections.length = 0;
+      const saved = window.history.state?.guideBranch?.[historyKey];
+      if (!Array.isArray(saved)) return;
+      for (const index of saved.slice(0, questions.length)) {
+        if ((index !== 0 && index !== 1) || !select(index)) break;
+      }
+    }
+
+    function saveSelections() {
+      const state = window.history.state;
+      try {
+        window.history.replaceState({
+          ...state,
+          guideBranch: { ...state?.guideBranch, [historyKey]: [...selections] },
+        }, "");
+      } catch {
+        // Interactive navigation still works if history updates are unavailable.
+      }
+    }
 
     function button(label, className, onClick) {
       const control = document.createElement("button");
@@ -47,7 +79,7 @@
     }
 
     function render(moveFocus) {
-      const current = history.at(-1);
+      const current = journey.at(-1);
       const step = steps.get(current);
       const heading = document.createElement("h3");
       heading.tabIndex = -1;
@@ -58,19 +90,24 @@
       if (step) {
         const choices = document.createElement("div");
         choices.className = "guide-yn-panel__choices";
-        step.answers.forEach(({ label, destination }, index) => {
+        step.answers.forEach(({ label }, index) => {
           const className = index === 0 ? "guide-yn-answer guide-yn-answer--yes" : "guide-yn-answer";
           choices.append(button(label, className, () => {
-            history.push(destination);
+            select(index);
+            saveSelections();
             render(true);
           }));
         });
         panel.append(choices);
       } else {
+        const selected = steps.get(journey.at(-2)).answers[selections.at(-1)];
+        const response = document.createElement("p");
+        response.className = "guide-yn-panel__response";
+        response.textContent = `選んだ回答　${selected.label}`;
         const description = document.createElement("p");
         description.className = "guide-yn-panel__result";
         description.textContent = current.description;
-        panel.append(description, current.source.cloneNode(true));
+        panel.append(response, description, current.source.cloneNode(true));
         if (current.reading) {
           const recommendation = document.createElement("div");
           recommendation.className = "guide-yn-panel__recommendation";
@@ -83,16 +120,20 @@
         }
       }
 
-      if (history.length > 1) {
+      if (selections.length) {
         const navigation = document.createElement("div");
         navigation.className = "guide-yn-panel__navigation";
         navigation.append(button("戻る", "guide-yn-control", () => {
-          history.pop();
+          journey.pop();
+          selections.pop();
+          saveSelections();
           render(true);
         }));
-        if (history.length > 2) {
+        if (selections.length > 1) {
           navigation.append(button("最初から", "guide-yn-control", () => {
-            history.length = 1;
+            journey.length = 1;
+            selections.length = 0;
+            saveSelections();
             render(true);
           }));
         }
@@ -102,8 +143,15 @@
       if (moveFocus) heading.focus();
     }
 
+    restoreSelections();
     render(false);
     diagram.hidden = true;
     figure.append(panel);
+    window.addEventListener("popstate", () => {
+      if (window.history.state?.guideBranch?.[historyKey]) {
+        restoreSelections();
+        render(false);
+      }
+    });
   }
 })();
