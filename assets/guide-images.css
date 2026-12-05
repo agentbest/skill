@@ -9,6 +9,10 @@
   border-radius: 16px;
 }
 
+.gd h2[id]:target {
+  scroll-margin-top: 125px;
+}
+
 .guide-diagram {
   margin: 0 0 1.5rem;
   padding: clamp(14px, 3vw, 22px);
