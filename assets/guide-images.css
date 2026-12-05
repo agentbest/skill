@@ -81,8 +81,7 @@
   content: "";
 }
 
-.guide-diagram--flow a,
-.guide-diagram--check a {
+.guide-diagram--flow a {
   display: block;
   font-weight: 750;
 }
@@ -138,28 +137,31 @@
   font-weight: 600;
 }
 
-.guide-diagram--check ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+.guide-diagram--decision table {
+  table-layout: fixed;
 }
 
-.guide-diagram--check li {
+.guide-diagram--decision thead th:first-child {
+  width: 39%;
+}
+
+.guide-diagram--decision tbody th {
+  background: color-mix(in srgb, var(--accent) 5%, var(--surface));
+}
+
+.guide-diagram--decision tbody td {
   position: relative;
-  padding: 9px 10px 9px 32px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: var(--surface);
+  padding-left: 22px;
 }
 
-.guide-diagram--check li::before {
+.guide-diagram--decision tbody td::before {
   position: absolute;
-  top: 13px;
-  left: 12px;
+  top: 16px;
+  left: 6px;
   width: 10px;
-  height: 10px;
-  border: 2px solid var(--accent);
-  border-radius: 3px;
+  height: 8px;
+  background: var(--accent);
+  clip-path: polygon(0 38%, 58% 38%, 58% 0, 100% 50%, 58% 100%, 58% 62%, 0 62%);
   content: "";
 }
 
@@ -221,8 +223,7 @@
 }
 
 @media (max-width: 650px) {
-  .guide-diagram--flow ol,
-  .guide-diagram--check ul {
+  .guide-diagram--flow ol {
     grid-template-columns: 1fr;
     grid-auto-flow: row;
   }
