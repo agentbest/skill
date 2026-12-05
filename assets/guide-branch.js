@@ -7,7 +7,8 @@
     const source = path.querySelector(".guide-yn-source");
     if (!description || !source) return undefined;
     const reading = path.querySelector(".guide-yn-reading");
-    return { description: description.textContent.trim(), source, reading };
+    const readingNote = path.querySelector(".guide-yn-reading-note");
+    return { description: description.textContent.trim(), source, reading, readingNote };
   }
 
   for (const figure of document.querySelectorAll(".guide-diagram--yes-no")) {
@@ -74,8 +75,10 @@
           const recommendation = document.createElement("div");
           recommendation.className = "guide-yn-panel__recommendation";
           const label = document.createElement("p");
+          label.className = "guide-yn-panel__reading-label";
           label.textContent = "次に読む";
           recommendation.append(label, current.reading.cloneNode(true));
+          if (current.readingNote) recommendation.append(current.readingNote.cloneNode(true));
           panel.append(recommendation);
         }
       }

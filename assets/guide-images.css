@@ -347,7 +347,7 @@
   background: var(--surface-2);
 }
 
-.guide-yn-panel__recommendation > p {
+.guide-yn-panel__reading-label {
   margin: 0 0 3px;
   color: var(--ink-2);
   font-size: .8rem;
@@ -356,6 +356,14 @@
 
 .guide-yn-panel__recommendation .guide-yn-reading {
   margin: 0;
+}
+
+.guide-yn-reading-note {
+  margin: 4px 0 0;
+  color: var(--ink-2);
+  font-size: .875rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .guide-yn-panel__navigation {
