@@ -50,19 +50,23 @@
     function restoreSelections() {
       journey.length = 1;
       selections.length = 0;
-      const saved = window.history.state?.guideBranch?.[historyKey];
+      const entry = window.history.state?.guideBranch?.[historyKey];
+      const saved = Array.isArray(entry) ? entry : entry?.answers;
       if (!Array.isArray(saved)) return;
       for (const index of saved.slice(0, questions.length)) {
         if ((index !== 0 && index !== 1) || !select(index)) break;
       }
     }
 
-    function saveSelections() {
+    function saveSelections(returnToResult = false) {
       const state = window.history.state;
       try {
         window.history.replaceState({
           ...state,
-          guideBranch: { ...state?.guideBranch, [historyKey]: [...selections] },
+          guideBranch: {
+            ...state?.guideBranch,
+            [historyKey]: { answers: [...selections], returnToResult },
+          },
         }, "");
       } catch {
         // Interactive navigation still works if history updates are unavailable.
@@ -114,7 +118,13 @@
           const label = document.createElement("p");
           label.className = "guide-yn-panel__reading-label";
           label.textContent = "次に読む";
-          recommendation.append(label, current.reading.cloneNode(true));
+          const readingLink = current.reading.cloneNode(true);
+          readingLink.addEventListener("click", (event) => {
+            if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+                event.ctrlKey || event.shiftKey || event.altKey) return;
+            saveSelections(true);
+          });
+          recommendation.append(label, readingLink);
           if (current.readingNote) recommendation.append(current.readingNote.cloneNode(true));
           panel.append(recommendation);
         }
@@ -152,6 +162,20 @@
         restoreSelections();
         render(false);
       }
+    });
+    window.addEventListener("pageshow", (event) => {
+      const navigation = performance.getEntriesByType("navigation")[0];
+      if (!event.persisted && navigation?.type !== "back_forward") return;
+      if (!window.history.state?.guideBranch?.[historyKey]?.returnToResult) return;
+      if (steps.has(journey.at(-1))) return;
+
+      // Let the browser finish restoring its own scroll position first.
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        panel.querySelector(".guide-yn-panel__heading")?.scrollIntoView({
+          block: "start",
+          behavior: "instant",
+        });
+      }));
     });
   }
 })();
