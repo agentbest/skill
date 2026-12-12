@@ -30,7 +30,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
@@ -56,6 +56,12 @@ jobs:
           # 転職メディアの企業記事との突き合わせ（失敗しても前回の data/media-companies.json で続ける）
           node fetch-media-companies.js || echo "::warning::転職メディアの企業記事を取得できませんでした（前回のまま続けます）"
 
+      # 転職市場の統計レポート（/news/・2026-12-12〜）。jobsite が厚労省の発表から出した記事の記録と数字を受け取る。
+      # jobsite の今日の更新（同じ月曜6時）が終わるのを最大20分待つ。失敗しても求人の更新は続ける
+      - name: 統計レポートの受け取り
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node tools/stats-news/sync.js --wait || echo "::warning::統計レポートの受け取りに失敗しました（前回のまま続けます）"
       - name: 再生成
         run: node rebuild.js
 

@@ -873,6 +873,10 @@ function build(root, full){
   const nCombo = pages.filter(p => p.rel.startsWith('jobs/') && p.rel.split('/').length === 3).length;
   console.log(`一覧ページを書き出しました: 職種 ${groups.length}・職種×勤務地 ${nCombo}・勤務地 ${areaUnits.length}（新規は ${LP_MIN}件以上・公開中は ${LP_KEEP}件以上で維持）`);
 
+  /* 5d. 転職市場の統計レポート（news/・毎週月曜）。jobsite と同じ記事（news.js は鏡写し）。
+     記録と数字は tools/stats-news/sync.js が jobsite から受け取る。canonical は jobs に向け、sitemap には入れない（求人ページ・企業ページと同じ扱い） */
+  require('./news').build(root, ctx, { esc, writePage, SITE, GROUP_SLUG, PREF_SLUG, canonSite: JOBS_SITE });
+
   /* 6. sitemap.xml / robots.txt */
   const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   const urls = [{ loc: `${SITE}/`, lastmod: today, pri: '1.0' }]
