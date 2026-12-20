@@ -588,12 +588,12 @@ function jobPage(ctx, j, related){
     { '@type': 'ListItem', position: gslug ? 3 : 2, name, item: canon },
   ]};
 
-  const title = `${name}｜${co}${titleSal(j)} - エージェントベストジョブ キャリアチェンジ`;
+  const title = `${name}｜${co}${titleSal(j)} - エージェントベストジョブ未経験転職`;
   const desc = jobDesc(j, co);
   const crumb = `<a href="/">ホーム</a><span class="sep">›</span>${gslug ? `<a href="/jobs/${gslug}/">${esc(group)}の求人</a><span class="sep">›</span>` : ''}<span class="cur">${esc(name)}</span>`;
   const back = gslug ? `/jobs/${gslug}/` : '/';
   return tpl
-    .replace('__TITLE__', () => esc(title.length > 70 ? `${name}｜${co} - エージェントベストジョブ キャリアチェンジ` : title))
+    .replace('__TITLE__', () => esc(title.length > 70 ? `${name}｜${co} - エージェントベストジョブ未経験転職` : title))
     .replace(/__OGTITLE__/g, () => esc(`${name}｜${co}${titleSal(j)}`))
     .replace(/__DESC__/g, () => esc(desc))
     .replace(/__CANON__/g, () => esc(jobsCanon))
@@ -679,7 +679,7 @@ function landingPage(ctx, p){
   const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: p.title, url: canon, description: desc };
   const html = ctx.lpTpl
     .replace('<meta name="robots" content="index,follow">', () => `<meta name="robots" content="${thin ? 'noindex' : 'index'},follow">`)
-    .replace('__TITLE__', () => esc(`${p.title}（${n.toLocaleString()}件） - エージェントベストジョブ キャリアチェンジ`))
+    .replace('__TITLE__', () => esc(`${p.title}（${n.toLocaleString()}件） - エージェントベストジョブ未経験転職`))
     .replace(/__OGTITLE__/g, () => esc(`${p.title}（${n.toLocaleString()}件）`))
     .replace(/__DESC__/g, () => esc(desc))
     .replace(/__CANON__/g, () => esc(canon))
