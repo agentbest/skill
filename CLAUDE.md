@@ -103,3 +103,10 @@ jobsite と同じ `.github/workflows/update-jobs.yml`（毎朝06:00 JST）。Sec
 - `rebuild.js` の `splitSite()`: 載せる求人のうち `newcomerOk()` が偽のものから「未経験」系タグを外す（28件。タグ絞り込み・特集・ヒーローの未経験歓迎に経験者向けが混ざらないように）。Airtable のタグは触らない。
 - 結果（10/18）: skill 2,479→2,252件。ホワイトカラーの未経験枠 625→約400件（エンジニア98→74、営業333→225、コンサル22→14、ITコンサル12→3）。判定は機械的なので境界の求人は残る（研究職・上流SEで数件）。直したい求人は語を足す（`NC_SKILL`・`NC_PARTIAL`）。
 - jobs は jobsShown() だけで決まるので件数は変わらない（site-split.js は鏡写しのため jobsite にも同じ変更を入れた）。
+
+## 勤務地の「本社所在地：」の行（2026-12-26）
+
+Airtable「勤務地」には、実際の勤務地の下に「本社所在地：〒…」を書き添える（勤務地が分からない求人はこの行だけ）。
+本社は働く場所とは限らないので、`work-location.js` の `workLoc()` で除いてから都道府県・市区町村・JobPosting の jobLocation を判定する。
+残りの文に「本社」「最寄」があるときは、これまでどおり原文を使う。求人ページの「勤務地」欄は原文のまま。
+⚠ jobsite・skill・shinsotsu・zaiseika-tenshoku に同じ `work-location.js` があり、各 `template.html` にも写しがある。片方だけ直さないこと。
