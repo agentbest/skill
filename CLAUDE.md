@@ -119,3 +119,10 @@ Airtable「勤務地」には、実際の勤務地の下に「本社所在地：
 - Airtable の元の欄は変えていない。JobPosting（構造化データ）は元の値を使う。
 - ⚠ `listAll()` に渡す列は `F` と `DF` の両方。`DF` を渡し忘れると、エラーにならず細かい項目が全部消える（取得ログの「細かい項目…あり: N件」で分かる）。
 - 値を抜き出す規則の正は `C:\Users\user\jobdb-import\lib\detail_fields.js`。サイト側で値を推測しない。
+
+## 新卒・アルバイト・業務委託・派遣の求人を取り込みで弾く（`job-kind.js`・2026-12-26）
+
+ハチワレさん「新卒の求人が中途の媒体に出たり、この辺りを検閲する仕組みがほしい」。`fetch-jobs.js` が `job-kind.js` の `siteBlockReason()` を呼び、区分が中途（または空）なのに新卒の求人と、題名がアルバイト・業務委託・派遣の求人を載せずに**ログに名指し**する。Airtable の行は触らない。
+
+- 「第二新卒歓迎」「新卒採用の人事」「新卒紹介の営業」「無期雇用派遣（正社員）」「副業OK」と、「正社員/業務委託」「契約社員/アルバイト」の併記は載せる。
+- ⚠ 正本は手元の `airtable-gate/lib/job-kind.js`。jobsite と skill の `job-kind.js` はその写しで、3か所を同じ内容にする。試験は `node --test test/job-kind.test.js`（airtable-gate で実行）。
